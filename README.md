@@ -58,10 +58,3 @@ zipping by jszip
 
 📜 license
 MIT – free to use, free to hack.
-
-
-
-
-
-
-Ask ChatGPT
