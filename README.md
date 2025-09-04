@@ -1,12 +1,67 @@
-# React + Vite
+# 🖼️ offline converter
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+a lightweight, client-side file converter built with **react + vite**.  
+it can handle:
+- image → image (png, jpeg, webp, avif)
+- image(s) → pdf
+- pdf → images  
 
-Currently, two official plugins are available:
+⚡ all conversions happen locally in your browser. nothing is uploaded anywhere.  
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## 🎯 why
+i was tired of shady online converters asking for logins, signups, or limiting downloads.  
+so i made this for my **own use**, but feel free to fork, edit, or improve it however you like.  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🚀 features
+- drag & drop support  
+- quality, resize, background, and format options  
+- pdf merge + page size/orientation controls  
+- progress tracking  
+- download single files or as a zip  
+- modern, glassy ui  
+
+---
+
+## 🛠️ setup
+
+clone the repo:
+```bash
+git clone git@github.com:but-pixelated/off-con.git
+cd off-con
+install dependencies:
+
+bash
+Copy code
+npm install
+run dev server:
+
+bash
+Copy code
+npm run dev
+build for production:
+
+bash
+Copy code
+npm run build
+💡 notes
+built with react, vite, tailwindcss
+
+pdf rendering uses pdfjs-dist
+
+pdf creation powered by jspdf
+
+zipping by jszip
+
+📜 license
+MIT – free to use, free to hack.
+
+
+
+
+
+
+Ask ChatGPT
